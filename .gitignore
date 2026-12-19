@@ -1,0 +1,8 @@
+notes_export.txt
+plan*.txt
+report.txt
+queue*.txt
+log.txt
+bodies/
+__pycache__/
+.DS_Store
